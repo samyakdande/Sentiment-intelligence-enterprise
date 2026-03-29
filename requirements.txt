@@ -1,0 +1,10 @@
+requests 
+beautifulsoup4 
+lxml
+streamlit
+cerebras-cloud-sdk
+openai
+matplotlib
+python-dotenv
+fpdf 
+pydantic

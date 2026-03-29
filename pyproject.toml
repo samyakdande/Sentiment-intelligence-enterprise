@@ -1,0 +1,20 @@
+[project]
+name = "sentiment-analysis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "cerebras-cloud-sdk>=1.67.0",
+    "elevenlabs>=2.36.1",
+    "fpdf>=1.7.2",
+    "lxml>=6.0.2",
+    "matplotlib>=3.10.8",
+    "openai>=2.20.0",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+    "selenium>=4.40.0",
+    "streamlit>=1.54.0",
+]

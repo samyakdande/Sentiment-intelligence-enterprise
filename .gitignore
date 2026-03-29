@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Outputs & scraped data
+outputs/
+cleaned_outputs/
+GIFT/data/
+
+# Logs
+*.log
+GIFT/scraper.log
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Generated files
+sentiment_report.pdf
+output.mp3
+youtube_full_page.html
+comments.json
+video_metadata.json
+cleaned_output.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
