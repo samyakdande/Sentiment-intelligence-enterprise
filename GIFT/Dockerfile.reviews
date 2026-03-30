@@ -1,0 +1,23 @@
+FROM python:3.11-slim
+
+# System deps for lxml
+RUN apt-get update && apt-get install -y \
+    libxml2-dev \
+    libxslt1-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+# Python deps — no Tor/stem needed
+RUN pip install --no-cache-dir \
+    requests \
+    beautifulsoup4 \
+    lxml
+
+WORKDIR /app
+
+COPY review_scraper.py  /app/review_scraper.py
+COPY User_Agents.json   /app/User_Agents.json
+
+# data/ is mounted at runtime — create it as a fallback
+RUN mkdir -p /app/data
+
+CMD ["python", "/app/review_scraper.py"]

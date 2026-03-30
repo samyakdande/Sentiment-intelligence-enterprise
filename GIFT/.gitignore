@@ -1,0 +1,18 @@
+# Scraped data — large files, regenerate by running scrapers
+data/products.csv
+data/reviews.csv
+data/www_amazon_in/
+
+# Test/debug artefacts
+test_*.html
+test_*.py
+check_data.py
+
+# Logs
+scraper.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
